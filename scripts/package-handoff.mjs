@@ -1,0 +1,11 @@
+import {mkdir,readFile,writeFile} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+await mkdir('.handoff',{recursive:true});
+execFileSync('git',['archive','--format=zip','--output=.handoff/davplus-eventos-source.zip','HEAD']);
+execFileSync('git',['bundle','create','.handoff/davplus-eventos.bundle','--all']);
+const commit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
+const manifest={repository:'https://github.com/davplus-events/eventos-qr',commit,generated_at:new Date().toISOString(),files:{}};
+for(const file of ['davplus-eventos-source.zip','davplus-eventos.bundle'])manifest.files[file]=createHash('sha256').update(await readFile('.handoff/'+file)).digest('hex');
+await writeFile('.handoff/manifest.json',JSON.stringify(manifest,null,2)+'\n');
+console.log('Entrega generada en .handoff (ZIP de fuente, Git bundle y manifiesto SHA-256).');

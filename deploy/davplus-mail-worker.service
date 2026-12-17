@@ -1,0 +1,12 @@
+[Unit]
+Description=DAV+ procesador de correo transaccional
+After=network-online.target
+[Service]
+Type=oneshot
+DynamicUser=yes
+EnvironmentFile=/etc/davplus/worker.env
+ExecStart=/usr/bin/node /opt/davplus/scripts/run-worker.mjs
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes

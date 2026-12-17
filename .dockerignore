@@ -1,0 +1,16 @@
+node_modules
+.git
+.env*
+!.env.example
+!.env.live.example
+supabase/functions/.env
+supabase/.temp
+supabase/functions/node_modules
+dist
+artifacts
+.demo-release
+.handoff
+playwright-report
+test-results
+*.zip
+*.log

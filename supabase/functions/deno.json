@@ -1,0 +1,9 @@
+{
+  "imports": {
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.120.0",
+    "qrcode": "npm:qrcode@1.5.4",
+    "svix": "npm:svix@2.11.2"
+  },
+  "compilerOptions": { "strict": true, "lib": ["deno.window", "dom"] },
+  "nodeModulesDir": "auto"
+}

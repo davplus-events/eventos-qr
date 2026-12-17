@@ -1,0 +1,335 @@
+.live-app {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #17213a;
+}
+.live-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 22px 30px;
+  background: #fff;
+  border-bottom: 1px solid #e1e9f4;
+}
+.live-header > img {
+  width: 110px;
+}
+.live-header > div {
+  flex: 1;
+}
+.live-header strong,
+.live-header small {
+  display: block;
+}
+.live-header strong {
+  font-size: 14px;
+}
+.live-header small {
+  font-size: 11px;
+  color: #7a8aa3;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.live-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 12px 30px;
+  background: #fff;
+  border-bottom: 1px solid #e1e9f4;
+}
+.live-nav button {
+  background: none;
+  color: #667e9f;
+  font-size: 12px;
+  padding: 11px 14px;
+  border-radius: 7px;
+}
+.live-nav button.active {
+  background: #e8f0ff;
+  color: #0b44c4;
+}
+.live-main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 28px 30px;
+}
+.live-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 25px 0;
+}
+.live-title h1 {
+  font-size: 35px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+.live-title p {
+  font-size: 12px;
+  color: #7a8aa3;
+  line-height: 1.8;
+}
+.live-field,
+.live-app form > label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 12px;
+  color: #6b80a0;
+  margin: 20px 0;
+}
+.live-app input:not([type="checkbox"]),
+.live-app select,
+.live-app textarea {
+  padding: 12px;
+  border: 1px solid #cddbeb;
+  border-radius: 7px;
+  background: #fff;
+  color: #233b43;
+  width: 100%;
+  margin: 0;
+  font: inherit;
+  min-width: 0;
+}
+.live-app textarea {
+  resize: vertical;
+  line-height: 1.8;
+}
+.live-app .ops-section > p {
+  overflow-wrap: anywhere;
+}
+.live-inline-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  align-items: end;
+  border-top: 1px solid #e1e9f4;
+  padding-top: 20px;
+  margin-top: 25px;
+}
+.live-inline-form > h3 {
+  grid-column: 1/-1;
+}
+.live-app form > label.live-check {
+  flex-direction: row;
+  align-items: flex-start;
+  line-height: 1.7;
+}
+.live-check input {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.live-check a {
+  color: #0b44c4;
+  text-decoration: underline;
+}
+.live-auth > form {
+  max-width: 550px;
+}
+.live-invitation summary {
+  cursor: pointer;
+  font-size: 12px;
+  color: #0b44c4;
+}
+.live-invitation form {
+  max-width: 550px;
+}
+.live-registration {
+  max-width: 600px;
+  margin-top: 25px;
+  border-top: 1px solid #e1e9f4;
+  padding-top: 20px;
+}
+.live-event h2 {
+  font-size: 30px;
+  line-height: 1.25;
+  margin-top: 22px;
+}
+.live-event > p {
+  line-height: 1.8;
+}
+.live-session {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #e1e9f4;
+}
+.live-session time {
+  font-size: 12px;
+  color: #0b44c4;
+}
+.live-session span {
+  display: block;
+  font-size: 10px;
+  color: #7a8aa3;
+}
+.live-session strong {
+  display: block;
+  font-size: 14px;
+  margin-top: 9px;
+  line-height: 1.6;
+}
+.live-full {
+  grid-column: 1/-1;
+}
+.live-full small {
+  font-size: 10px;
+  line-height: 1.7;
+}
+.live-my-ticket {
+  padding: 20px 0;
+  border-top: 1px solid #e1e9f4;
+}
+.live-my-ticket h3 {
+  font-size: 18px;
+}
+.live-my-ticket p {
+  font-size: 12px;
+  color: #7a8aa3;
+}
+.live-badge {
+  max-width: 360px;
+  margin: 30px auto;
+  border: 1px solid #dfe7f3;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+}
+.live-badge > img:first-child {
+  width: 90px;
+}
+.live-badge h3 {
+  font-size: 23px;
+  overflow-wrap: anywhere;
+}
+.live-badge .live-qr {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 20px auto;
+}
+.live-camera {
+  margin: 20px 0;
+}
+.live-camera video {
+  display: block;
+  width: 100%;
+  max-height: 430px;
+  object-fit: contain;
+  background: #0a1740;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+.live-band {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #e1e9f4;
+  margin-top: 20px;
+  padding-top: 20px;
+  font-size: 11px;
+}
+.live-band > span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.live-secret {
+  padding: 20px;
+  background: #fff5e3;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.live-log {
+  font-size: 11px !important;
+}
+.live-main footer {
+  font-size: 10px;
+  line-height: 1.8;
+}
+.live-start {
+  max-width: 700px;
+  padding: 50px 25px;
+  margin: auto;
+}
+.live-start img {
+  width: 100px;
+}
+.live-start h1 {
+  font-size: 30px;
+}
+.live-start p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+@media (max-width: 700px) {
+  .live-header {
+    padding: 18px;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .live-header > img {
+    width: 85px;
+  }
+  .live-header > .secondary {
+    font-size: 10px;
+  }
+  .live-nav {
+    padding: 12px 18px;
+    gap: 5px;
+  }
+  .live-nav button {
+    font-size: 11px;
+    padding: 10px;
+  }
+  .live-main {
+    padding: 18px;
+    margin: 0;
+  }
+  .live-title {
+    flex-wrap: wrap;
+  }
+  .live-title h1 {
+    font-size: 29px;
+  }
+  .live-inline-form {
+    grid-template-columns: 1fr;
+  }
+  .live-event h2 {
+    font-size: 25px;
+  }
+  .live-band {
+    flex-wrap: wrap;
+  }
+  .live-band > .secondary {
+    font-size: 10px;
+  }
+  .live-app .ops-section {
+    padding: 22px;
+  }
+  .live-app .ops-create-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .live-app .ops-create-form > label {
+    width: 100%;
+  }
+  .live-app .live-auth > form {
+    max-width: 100%;
+  }
+  .live-app input[type="datetime-local"] {
+    max-width: 100%;
+  }
+  .live-app .ops-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .live-app h1,
+  .live-app h2 {
+    overflow-wrap: anywhere;
+  }
+}

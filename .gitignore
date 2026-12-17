@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.vercel/
+coverage/
+
+.demo-release/
+
+# Entornos y artefactos locales de entrega
+artifacts/
+playwright-report/
+test-results/
+.handoff/
+*.zip
+*.log
+supabase/.temp/
+supabase/.branches/
+!.env.live.example
+!supabase/functions/.env.example
