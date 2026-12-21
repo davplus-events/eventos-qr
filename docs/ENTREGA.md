@@ -1,6 +1,6 @@
 # Entrega al desarrollador
 
-Repositorio privado: https://github.com/davplus-events/eventos-qr. Cuenta de trabajo indicada por la propietaria: **noabenitezcarrillo-creator**. La organización ya está creada. No hay automatismos de publicación ni secretos de producción en GitHub Actions.
+Repositorio: https://github.com/davplus-events/eventos-qr. La organización ya está creada. No hay automatismos de publicación ni secretos de producción en GitHub Actions.
 
 ## Orden de trabajo
 
@@ -25,7 +25,7 @@ El desarrollador configura despliegue, migraciones, funciones y pruebas siguiend
 
 ## Colaboradores de GitHub
 
-Se pueden añadir después. Para trabajar en este repositorio suele bastar Write. Owner administra toda la organización y no debe concederse por defecto. No se ha invitado a ninguna persona externa: falta su identificador y una instrucción concreta de invitación.
+El repositorio público se puede leer y clonar sin invitación. Para subir cambios al repositorio de DAV+ hace falta una invitación de colaborador. Se pueden añadir después. Para trabajar en este repositorio suele bastar Write. Owner administra toda la organización y no debe concederse por defecto. No se ha invitado a ninguna persona externa: falta su identificador y una instrucción concreta de invitación.
 
 ## Aceptación
 

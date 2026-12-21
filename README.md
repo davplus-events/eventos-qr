@@ -28,13 +28,15 @@ El modo conectado implementa el núcleo: eventos, entradas gratuitas, inscripci�
 
 ## Para quien recibe el repositorio
 
+**Empieza por [EMPEZAR_AQUI.md](EMPEZAR_AQUI.md)**: resume qué instalar, qué accesos hacen falta y qué partes siguen siendo demo.
+
 1. Leer [Entrega y responsabilidades](docs/ENTREGA.md).
 2. Seguir [Instalación local](docs/INSTALACION.md) para arrancar Supabase y probar el modo conectado.
 3. Configurar [variables y servicios](docs/CONFIGURACION.md).
 4. Desplegar siguiendo [Servidor propio y dominio](docs/DESPLIEGUE.md).
 5. Completar las [pruebas y aceptación](docs/PRUEBAS.md) antes de usar datos reales.
 
-También: [Seguridad](docs/SEGURIDAD.md), [Arquitectura](docs/ARQUITECTURA.md), [Uso operativo](docs/OPERACION_ADMIN.md), [copias y recuperación](docs/BACKUPS.md) y [colaboración](CONTRIBUTING.md). `docs/history/` conserva documentos del prototipo y no describe el estado actual.
+También: [Seguridad](docs/SEGURIDAD.md), [Arquitectura](docs/ARQUITECTURA.md), [Uso operativo](docs/OPERACION_ADMIN.md), [copias y recuperación](docs/BACKUPS.md) y [colaboración](CONTRIBUTING.md).
 
 ## Comandos
 

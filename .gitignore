@@ -20,3 +20,10 @@ supabase/.temp/
 supabase/.branches/
 !.env.live.example
 !supabase/functions/.env.example
+
+# Datos operativos y copias: nunca publicar
+exports/
+backups/
+*.dump
+*.backup
+*.bundle

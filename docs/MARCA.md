@@ -4,9 +4,8 @@ La plataforma usa los logotipos reales de DAV+, conservando proporciones y color
 
 ## Recursos
 
-- `public/brand/dav-plus-logo.jpg`: copia sin alterar de `Desktop/PROYECTOS/revista dav+/logo DAV+ letras azules.jpg`, para fondos blancos.
-- `public/brand/davplus-web.png`: logotipo blanco/cian descargado de https://davplus.click/imagenes/logo-dav.png, para la navegación oscura.
-- Lámina local consultada: `Desktop/PROYECTOS/revista dav+/Direccion visual DAV+.png`.
+- `public/brand/dav-plus-logo.jpg`: logotipo proporcionado para fondos blancos.
+- `public/brand/davplus-web.png`: logotipo blanco/cian de la web de DAV+, para navegación oscura.
 
 ## Dirección aprobada
 
